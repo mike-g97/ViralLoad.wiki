@@ -55,7 +55,7 @@ In this game there’s only the main level. The level becomes more challenging a
 
 ##MVP Milestones
 
-####Week 1 (7/7 - 7/11/2014)
+#### Week 1 (7/7 - 7/11/2014)
 
        •	Implement Gameplay scene and collision physics
 
@@ -73,7 +73,7 @@ In this game there’s only the main level. The level becomes more challenging a
 
        •	Implement virus moving animation
 
-####Week 2 (7/14 - 7/18/2014) - finishing a playable build
+#### Week 2 (7/14 - 7/18/2014) - finishing a playable build
 
        •	Implement infected percentage and game over scene
 

@@ -19,7 +19,7 @@ In this game there’s only the main level. The level becomes more challenging a
 
        •	Gameplay
 
-       •	Game Over (needs current score and high score)
+       •	Game Over (needs current score, high score, play, and main menu)
 
        •	Pause (needs continue button, restart button, and main menu button)
 
@@ -83,10 +83,11 @@ In this game there’s only the main level. The level becomes more challenging a
 
                o	Add play button and view high score button
 
-       •	Implement Pause 
+       •	Implement Pause and Game Over
 
                o	Add continue button, main menu button, and restart button
 
+               o	Add current score, high score, play button, and main menu button
 ##### Week 3 (7/21 - 7/25/2014)
 
        •	Finish and polish 
